@@ -8,7 +8,7 @@
 # directly. No shell, no package manager.
 ARG LEGO_VERSION
 
-FROM alpine:3.24 AS download
+FROM alpine:3.25 AS download
 ARG LEGO_VERSION
 ARG TARGETARCH
 RUN apk add --no-cache curl
@@ -17,7 +17,7 @@ RUN sh /usr/local/bin/fetch-lego.sh
 
 # CA bundle assembled from Alpine here - not pulled from another image. The empty
 # /data directory (mode 0700) is the working and storage directory.
-FROM alpine:3.24 AS certs
+FROM alpine:3.25 AS certs
 RUN mkdir -p /rootfs/etc/apk && \
     cp /etc/apk/repositories /rootfs/etc/apk/repositories && \
     cp -a /etc/apk/keys /rootfs/etc/apk/keys && \

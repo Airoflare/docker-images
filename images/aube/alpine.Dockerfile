@@ -12,7 +12,7 @@ FROM node:${NODE_VERSION}-alpine AS node
 
 # Download stage - fetch prebuilt static musl binaries from GitHub releases and
 # verify them against aube's sigstore release bundle (see fetch-aube.sh).
-FROM alpine:3.24 AS downloader
+FROM alpine:3.25 AS downloader
 
 ARG AUBE_VERSION
 ARG TARGETARCH
@@ -23,7 +23,7 @@ COPY fetch-aube.sh /usr/local/bin/fetch-aube.sh
 RUN sh /usr/local/bin/fetch-aube.sh
 
 # Runtime stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG AUBE_VERSION
 ARG NODE_VERSION

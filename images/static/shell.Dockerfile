@@ -2,7 +2,7 @@
 # scratch with its applet links. The Alpine package metadata (/etc/alpine-release,
 # /etc/os-release, /lib/apk/db/installed) is kept so image scanners can see that
 # BusyBox is present; no Alpine runtime, package manager, or apk config ships.
-FROM alpine:3.24 AS busybox
+FROM alpine:3.25 AS busybox
 RUN mkdir -p /rootfs/etc/apk && \
     cp /etc/apk/repositories /rootfs/etc/apk/repositories && \
     cp -a /etc/apk/keys /rootfs/etc/apk/keys && \
