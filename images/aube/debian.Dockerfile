@@ -11,7 +11,7 @@ FROM node:${NODE_VERSION}-trixie-slim AS node
 
 # Download stage - fetch prebuilt static musl binaries from GitHub releases and
 # verify them against aube's sigstore release bundle (see fetch-aube.sh).
-FROM alpine:3.24 AS downloader
+FROM alpine:3.25 AS downloader
 
 ARG AUBE_VERSION
 ARG TARGETARCH

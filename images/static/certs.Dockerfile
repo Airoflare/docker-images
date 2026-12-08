@@ -2,7 +2,7 @@
 # (/etc/alpine-release for OS detection and /lib/apk/db/installed) so image
 # scanners can see the ca-certificates packages. No package manager, shell, or
 # other Alpine files ship - only the bundle and that metadata.
-FROM alpine:3.24 AS certificates
+FROM alpine:3.25 AS certificates
 RUN mkdir -p /rootfs/etc/apk && \
     cp /etc/apk/repositories /rootfs/etc/apk/repositories && \
     cp -a /etc/apk/keys /rootfs/etc/apk/keys && \

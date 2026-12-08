@@ -15,7 +15,7 @@
 # <sqlite-version>-v<image-version> (e.g. 3.53.4-v0.1.0).
 FROM peakimages/sqlite:3.54.1-v0.1.0 AS sqlite
 
-FROM alpine:3.24 AS rootfs
+FROM alpine:3.25 AS rootfs
 RUN mkdir -p /rootfs/etc/apk && \
     cp /etc/apk/repositories /rootfs/etc/apk/repositories && \
     cp -a /etc/apk/keys /rootfs/etc/apk/keys && \
