@@ -42,12 +42,12 @@ Both variants run as UID/GID `55555`, with `ENTRYPOINT ["cloudflared", "--no-aut
 <!-- TRIVY:START -->
 | Tag | Arch | Critical | High | Medium | Low | Unknown |
 |---|---|---|---|---|---|---|
-| `latest` | amd64 | 0 | 0 | 0 | 0 | 0 |
-| `latest` | arm64 | 0 | 0 | 0 | 0 | 0 |
-| `debug` | amd64 | 0 | 0 | 0 | 0 | 0 |
-| `debug` | arm64 | 0 | 0 | 0 | 0 | 0 |
+| `latest` | amd64 | 0 | 0 | 0 | 0 | 8 |
+| `latest` | arm64 | 0 | 0 | 0 | 0 | 8 |
+| `debug` | amd64 | 0 | 0 | 0 | 0 | 8 |
+| `debug` | arm64 | 0 | 0 | 0 | 0 | 8 |
 
-_Scanned 2026-12-07 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
+_Scanned 2026-12-11 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
 <!-- TRIVY:END -->
 
 Any findings here are in `cloudflared`'s own Go dependencies (upstream code), not in the packaging. They are surfaced only because these images carry an SBOM and are scanned; the official image publishes neither.
