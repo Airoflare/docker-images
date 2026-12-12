@@ -39,10 +39,10 @@ Use the **debian** variant if your app has native dependencies that don't play w
 |---|---|---|---|---|---|---|
 | `alpine` | amd64 | 0 | 7 | 11 | 10 | 0 |
 | `alpine` | arm64 | 0 | 7 | 11 | 10 | 0 |
-| `debian` | amd64 | 0 | 49 | 66 | 73 | 17 |
-| `debian` | arm64 | 0 | 49 | 66 | 73 | 17 |
+| `debian` | amd64 | 0 | 49 | 69 | 73 | 14 |
+| `debian` | arm64 | 0 | 49 | 69 | 73 | 14 |
 
-_Scanned 2026-12-11 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
+_Scanned 2026-12-12 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
 <!-- TRIVY:END -->
 
 ## Usage
