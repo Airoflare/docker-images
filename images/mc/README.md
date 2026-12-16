@@ -37,8 +37,8 @@ The `mc` version never changes, but weekly rebuilds recompile it with the curren
 <!-- TRIVY:START -->
 | Tag | Arch | Critical | High | Medium | Low | Unknown |
 |---|---|---|---|---|---|---|
-| `latest` | amd64 | 1 | 26 | 21 | 0 | 4 |
-| `latest` | arm64 | 1 | 26 | 21 | 0 | 4 |
+| `latest` | amd64 | 1 | 28 | 21 | 1 | 1 |
+| `latest` | arm64 | 1 | 28 | 21 | 1 | 1 |
 
 _Scanned 2026-12-16 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
 <!-- TRIVY:END -->

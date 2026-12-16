@@ -39,8 +39,8 @@ Use the **debian** variant if your app has native dependencies that don't play w
 |---|---|---|---|---|---|---|
 | `alpine` | amd64 | 0 | 7 | 11 | 10 | 0 |
 | `alpine` | arm64 | 0 | 7 | 11 | 10 | 0 |
-| `debian` | amd64 | 0 | 51 | 70 | 73 | 22 |
-| `debian` | arm64 | 0 | 51 | 70 | 73 | 22 |
+| `debian` | amd64 | 0 | 53 | 70 | 73 | 21 |
+| `debian` | arm64 | 0 | 53 | 70 | 73 | 21 |
 
 _Scanned 2026-12-16 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
 <!-- TRIVY:END -->
