@@ -37,8 +37,8 @@ Use the **debian** variant if your app has native dependencies that don't play w
 <!-- TRIVY:START -->
 | Tag | Arch | Critical | High | Medium | Low | Unknown |
 |---|---|---|---|---|---|---|
-| `alpine` | amd64 | 0 | 7 | 11 | 10 | 0 |
-| `alpine` | arm64 | 0 | 7 | 11 | 10 | 0 |
+| `alpine` | amd64 | 0 | 10 | 14 | 10 | 0 |
+| `alpine` | arm64 | 0 | 10 | 14 | 10 | 0 |
 | `debian` | amd64 | 0 | 53 | 70 | 73 | 21 |
 | `debian` | arm64 | 0 | 53 | 70 | 73 | 21 |
 

@@ -39,8 +39,8 @@ For the exact versions in a given tag, see the [GHCR package page](https://githu
 |---|---|---|---|---|---|---|
 | `minimal` | amd64 | 0 | 0 | 0 | 0 | 0 |
 | `minimal` | arm64 | 0 | 0 | 0 | 0 | 0 |
-| `shell` | amd64 | 0 | 0 | 0 | 0 | 0 |
-| `shell` | arm64 | 0 | 0 | 0 | 0 | 0 |
+| `shell` | amd64 | 0 | 1 | 1 | 0 | 0 |
+| `shell` | arm64 | 0 | 1 | 1 | 0 | 0 |
 | `curl` | amd64 | 0 | 0 | 0 | 0 | 0 |
 | `curl` | arm64 | 0 | 0 | 0 | 0 | 0 |
 | `certs` | amd64 | 0 | 0 | 0 | 0 | 0 |

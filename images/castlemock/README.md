@@ -37,8 +37,8 @@ The Castle Mock version never changes, but weekly rebuilds recompile it with the
 <!-- TRIVY:START -->
 | Tag | Arch | Critical | High | Medium | Low | Unknown |
 |---|---|---|---|---|---|---|
-| `latest` | amd64 | 12 | 42 | 53 | 21 | 0 |
-| `latest` | arm64 | 12 | 42 | 53 | 21 | 0 |
+| `latest` | amd64 | 12 | 45 | 56 | 21 | 0 |
+| `latest` | arm64 | 12 | 45 | 56 | 21 | 0 |
 
 _Scanned 2026-12-17 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
 <!-- TRIVY:END -->
