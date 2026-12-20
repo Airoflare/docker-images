@@ -37,10 +37,10 @@ Weekly rebuilds refresh the base images, then move `latest` and `<version>`. Pin
 <!-- TRIVY:START -->
 | Tag | Arch | Critical | High | Medium | Low | Unknown |
 |---|---|---|---|---|---|---|
-| `latest` | amd64 | 4 | 124 | 246 | 210 | 34 |
-| `latest` | arm64 | 4 | 124 | 246 | 210 | 34 |
+| `latest` | amd64 | 4 | 124 | 265 | 210 | 15 |
+| `latest` | arm64 | 4 | 124 | 265 | 210 | 15 |
 
-_Scanned 2026-12-17 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
+_Scanned 2026-12-20 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
 <!-- TRIVY:END -->
 
 ---
