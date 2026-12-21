@@ -34,10 +34,10 @@ Images are rebuilt every week, so all tags except the `-<date>` tags move to the
 <!-- TRIVY:START -->
 | Tag | Arch | Critical | High | Medium | Low | Unknown |
 |---|---|---|---|---|---|---|
-| `latest` | amd64 | 0 | 2 | 2 | 1 | 0 |
-| `latest` | arm64 | 0 | 2 | 2 | 1 | 0 |
+| `latest` | amd64 | 0 | 0 | 0 | 0 | 0 |
+| `latest` | arm64 | 0 | 0 | 0 | 0 | 0 |
 
-_Scanned 2026-12-20 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
+_Scanned 2026-12-21 with Trivy 0.75.0. OS and language package CVEs, fixed and unfixed. Counts change as new advisories are published; a weekly rebuild pulls in base-image fixes._
 <!-- TRIVY:END -->
 
 ---
