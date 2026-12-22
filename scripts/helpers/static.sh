@@ -12,7 +12,7 @@ set -euo pipefail
 MINIMAL_VERSION="v1.0.0"
 
 # renovate: datasource=docker depName=alpine
-ALPINE_RELEASE="3.24"
+ALPINE_RELEASE="3.25"
 
 variant="${1:?variant required}"
 

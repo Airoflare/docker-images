@@ -15,7 +15,7 @@ ARG RUNNER_IMAGE="debian:${DEBIAN_VERSION}"
 ARG MIX_TARGET=application
 
 # Fetch only the two packages the build needs from the pinned release commit.
-FROM alpine:3.24 AS source
+FROM alpine:3.25 AS source
 
 # Commit of the @core/sync-service@1.8.1 release. Keep it in step with the
 # version in scripts/helpers/electric.sh when moving to another release.

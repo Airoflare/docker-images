@@ -6,7 +6,7 @@
 # connectivity. Still scratch: no package manager, no Alpine runtime.
 ARG CLOUDFLARED_VERSION
 
-FROM alpine:3.24 AS download
+FROM alpine:3.25 AS download
 ARG CLOUDFLARED_VERSION
 ARG TARGETARCH
 RUN apk add --no-cache curl jq
@@ -16,7 +16,7 @@ COPY fetch-cloudflared.sh /usr/local/bin/fetch-cloudflared.sh
 RUN --mount=type=secret,id=github_token sh /usr/local/bin/fetch-cloudflared.sh
 
 # BusyBox + CA bundle assembled from Alpine here - not pulled from another image.
-FROM alpine:3.24 AS rootfs
+FROM alpine:3.25 AS rootfs
 RUN mkdir -p /rootfs/etc/apk && \
     cp /etc/apk/repositories /rootfs/etc/apk/repositories && \
     cp -a /etc/apk/keys /rootfs/etc/apk/keys && \

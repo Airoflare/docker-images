@@ -40,7 +40,7 @@ RUN set -eu; \
 
 # BusyBox shell + CA certificates assembled from Alpine (not another image). The
 # Alpine package metadata is kept so scanners see the ca-certificates package.
-FROM alpine:3.24 AS rootfs
+FROM alpine:3.25 AS rootfs
 RUN mkdir -p /rootfs/etc/apk && \
     cp /etc/apk/repositories /rootfs/etc/apk/repositories && \
     cp -a /etc/apk/keys /rootfs/etc/apk/keys && \

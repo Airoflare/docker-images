@@ -7,7 +7,7 @@
 # package; the Go binary itself is scanned directly. No shell, no package manager.
 ARG CLOUDFLARED_VERSION
 
-FROM alpine:3.24 AS download
+FROM alpine:3.25 AS download
 ARG CLOUDFLARED_VERSION
 ARG TARGETARCH
 RUN apk add --no-cache curl jq
@@ -17,7 +17,7 @@ COPY fetch-cloudflared.sh /usr/local/bin/fetch-cloudflared.sh
 RUN --mount=type=secret,id=github_token sh /usr/local/bin/fetch-cloudflared.sh
 
 # CA bundle assembled from Alpine here - not pulled from another image.
-FROM alpine:3.24 AS certs
+FROM alpine:3.25 AS certs
 RUN mkdir -p /rootfs/etc/apk && \
     cp /etc/apk/repositories /rootfs/etc/apk/repositories && \
     cp -a /etc/apk/keys /rootfs/etc/apk/keys && \

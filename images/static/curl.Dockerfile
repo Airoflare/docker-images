@@ -3,7 +3,7 @@
 # scratch. The Alpine package metadata (/etc/alpine-release, /etc/os-release,
 # /lib/apk/db/installed) is kept so image scanners can see the packages that are
 # present; no shell, package manager, or apk config ships.
-FROM alpine:3.24 AS curl-rootfs
+FROM alpine:3.25 AS curl-rootfs
 # alpine-release provides /etc/alpine-release and /etc/os-release (needed for OS
 # detection). ca-certificates-bundle ships the prebuilt /etc/ssl/certs/ca-
 # certificates.crt as a plain file, so the bundle exists even though `apk --root`

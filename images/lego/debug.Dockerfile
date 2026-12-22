@@ -6,7 +6,7 @@
 # the ACME server. Still scratch: no package manager, no Alpine runtime.
 ARG LEGO_VERSION
 
-FROM alpine:3.24 AS download
+FROM alpine:3.25 AS download
 ARG LEGO_VERSION
 ARG TARGETARCH
 RUN apk add --no-cache curl
@@ -15,7 +15,7 @@ RUN sh /usr/local/bin/fetch-lego.sh
 
 # BusyBox + CA bundle assembled from Alpine here - not pulled from another image.
 # The empty /data directory (mode 0700) is the working and storage directory.
-FROM alpine:3.24 AS rootfs
+FROM alpine:3.25 AS rootfs
 RUN mkdir -p /rootfs/etc/apk && \
     cp /etc/apk/repositories /rootfs/etc/apk/repositories && \
     cp -a /etc/apk/keys /rootfs/etc/apk/keys && \
